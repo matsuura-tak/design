@@ -1,5 +1,5 @@
 {
-  "org_version": "0.2.0",
+  "org_version": "0.5.0",
   "app_name": "design",
   "idea": "作品の名前は当てず、自分の言葉で観る。一人でできる対話型鑑賞のアプリ",
   "owner": "matsuura-tak",
@@ -15,11 +15,15 @@
     "acceptance_tests": [
       "ios/AcceptanceTests/",
       "backend/tests/acceptance/"
-    ]
+    ],
+    "web": "web/"
   },
   "commands": {
     "ios_build": "",
     "ios_test": "",
-    "backend_test": ""
-  }
+    "backend_test": "",
+    "web_build": "",
+    "web_test": ""
+  },
+  "approvals": "each"
 }
